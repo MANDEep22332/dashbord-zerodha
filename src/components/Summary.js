@@ -1,4 +1,5 @@
 import React from "react";
+import Trending7D from "./Trending7D";   // make sure the path is correct
 
 const Summary = () => {
   return (
@@ -6,6 +7,11 @@ const Summary = () => {
       <div className="username">
         <h6>Hi, User!</h6>
         <hr className="divider" />
+      </div>
+
+      {/* ====== 7-Day Market Trends Section ====== */}
+      <div className="section" style={{ marginBottom: "24px" }}>
+        <Trending7D />
       </div>
 
       <div className="section">
@@ -56,8 +62,6 @@ const Summary = () => {
           </div>
         </div>
         <hr className="divider" />
-
-        
       </div>
     </>
   );
